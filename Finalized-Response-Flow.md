@@ -13,4 +13,5 @@ Data Usage and Storage
 
 > Integrated with the platform’s backend services to retrieve summaries of graphs using graph ideas as well:
   > > Graph summaries from annotation backends.
+
   > > Generated hypothesis summaries from hypothesis-generation backends.
