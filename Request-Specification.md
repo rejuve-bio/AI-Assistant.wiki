@@ -11,6 +11,8 @@ Most entity-centric biological questions are first normalized into the following
     "predicates": []
   }
 }
+```
+
 Execution Variants:
 General database queries (e.g. counts or statistics) are converted to Cypher and return only the final answer, without exposing the JSON structure.
 
