@@ -6,9 +6,11 @@ Data Usage and Storage
   > > User-uploaded data
   > > Galaxy workflow execution output files
   > > Platform-related information and documentation
+
 > Redis is for storing temporary api response
+
 > MongoDB is for persistant storage of users history chat history and memory layer of the agent.
 
-Integrated with the platform’s backend services to retrieve summaries of graphs using graph ideas as well:
-   Graph summaries from annotation backends
-   Generated hypothesis summaries from hypothesis-generation backends
+> Integrated with the platform’s backend services to retrieve summaries of graphs using graph ideas as well:
+  > > Graph summaries from annotation backends.
+  > > Generated hypothesis summaries from hypothesis-generation backends.
