@@ -5,7 +5,7 @@ The AI Assistant Backend powers natural-language querying over biological knowle
 
 At a high level, the system:
 1. Accepts a natural language question
-2. Converts it into a structured graph request
+2. Converts it into a structured anotating format graph request
 3. Retrieves data from graph and vector stores
 4. Synthesizes a grounded response using LLMs
 
